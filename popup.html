@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { width: 300px; margin: 0; padding: 12px; font: 14px sans-serif; }
+    h1 { margin: 0 0 8px; font-size: 15px; }
+    form { display: flex; gap: 4px; margin-bottom: 8px; }
+    input { flex: 1; padding: 4px 6px; }
+    ul { list-style: none; margin: 0; padding: 0; max-height: 260px; overflow: auto; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; border-bottom: 1px solid #eee; }
+    li small { color: #777; display: block; }
+    .empty { color: #888; padding: 8px 0; }
+  </style>
+</head>
+<body>
+  <label><input type="checkbox" id="hideShorts" style="flex:none" /> 쇼츠 전체 숨기기</label>
+  <h1 style="margin-top:10px">차단한 채널</h1>
+  <form id="form">
+    <input id="handle" placeholder="@핸들 직접 추가" />
+    <button>추가</button>
+  </form>
+  <ul id="list"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>

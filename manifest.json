@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube 사용자 차단",
+  "version": "1.0.0",
+  "description": "유튜브에서 특정 채널/사용자의 영상과 댓글을 숨깁니다.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqBbah9bxw80rh9rjGCvtQk2NfymcvvdFT4tMa86GqwwArxlbLeik4RmK53kSrEIgUk1WaleQcM/7AAvaowGZxu4xA3zkBctOfF2r6EjjRfmEF8/JKR2tAcBqbQi3PZ/XxZk7wu+k5xHESkrDcfa68vL3ni+gjO3rFbCkHZBeYSvUqPTEnItezK+UBZj35XUrUkWPPAIKKJB7cFnzole7EDuzb4EKQ7eOwwNtQKcS77ML/iRBEiCHmcAcgVih4mpNIWAt1Pg5SeMpX7xG1qx00TEii+lXWh+crvH5bSw7Mw/1Y1nyNGWqNv8rzmLRMAPkeooWwZIRZlfBkj1OvFQ04wIDAQAB",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "차단 목록"
+  }
+}
